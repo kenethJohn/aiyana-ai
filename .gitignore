@@ -1,0 +1,13 @@
+# Python environment (rebuild with: pip install -r requirements.txt)
+.venv/
+__pycache__/
+
+# Training data: rebuild with python prepare.py
+data/
+
+# Trained model: too big for GitHub (over 100 MB); rebuild with python train.py
+out/
+*.pt
+
+# Training progress log
+train.log
